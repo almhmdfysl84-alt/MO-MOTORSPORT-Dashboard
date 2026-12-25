@@ -1,4 +1,7 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
 
 android {
     namespace 'com.mo.motorsport'
@@ -10,4 +13,5 @@ android {
         versionCode 1
         versionName '1.0.0'
     }
+    kotlinOptions { jvmTarget = '17' }
 }
